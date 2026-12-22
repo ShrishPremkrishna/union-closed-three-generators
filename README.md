@@ -1,4 +1,4 @@
-# Union-closed families with few generators through each point
+# Union-closed families with three generators through a point, and a short proof of Knill's theorem
 
 Shrish Premkrishna · December 22, 2026
 
@@ -10,7 +10,7 @@ More generally, a generator may lie inside another one if all its points lie in 
 
 The paper also gives a direct proof of Knill's theorem, in about one page. We found it while working on the main theorem. We have not seen the full text of El-Zahar (1997) and of Llano, Montellano-Ballesteros, Rivera-Campo and Strausz (2008), who worked on the same statement, so we do not know whether this proof was known.
 
-Two cases with three generators through each point were known. Bruhn, Charbit, Schaudt and Telle proved the case where each generator has at most three points. There generators may contain each other freely, so the theorem above does not contain theirs. Long ([10 December 2026](https://github.com/long-mathematics/frankl-union-closed-sets/blob/a7afc4485c/generators/two-laws/counting/counting.md), Section 8) proved the case where any two generators share at most one point, which the theorem above does contain. Apart from these, for three generators through each point, what remains open is a generator inside another one that has two points in different sets of generators.
+Two cases with three generators through each point were known. Bruhn, Charbit, Schaudt and Telle proved the case where each generator has at most three points. There generators may contain each other freely, so the theorem above does not contain theirs. Long ([10 December 2026](https://github.com/long-mathematics/frankl-union-closed-sets/blob/a7afc4485c/generators/two-laws/counting/counting.md), Section 8) posted a proof for the case where any two generators share at most one point, which the theorem above does contain. The theorem does not cover a generator inside another one that has two points in different sets of generators. Part of that case is known, and the paper says which; in general it is open.
 
 **Formal proof.** Lean checks the theorem and both special cases, Knill's theorem and the one in bold, completely. It uses the three standard axioms and assumes no result from the literature. With [Elan](https://github.com/leanprover/elan) installed, this rebuilds the proof and compares its statements and axioms with the recorded ones:
 

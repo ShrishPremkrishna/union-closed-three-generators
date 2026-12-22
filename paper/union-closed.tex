@@ -6,7 +6,7 @@
 \usepackage[expansion=false]{microtype}
 \usepackage{newunicodechar}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={A short proof of Knill's theorem on union-closed families, and three generators through a point},pdfauthor={Shrish Premkrishna}}
+\hypersetup{pdftitle={Union-closed families with three generators through a point, and a short proof of Knill's theorem},pdfauthor={Shrish Premkrishna}}
 \ifdefined\pdftrailerid\pdftrailerid{}\fi
 \newunicodechar{α}{\ensuremath{\alpha}}
 \newunicodechar{𝒢}{\ensuremath{\mathcal G}}
@@ -28,7 +28,7 @@
 \newcommand{\eps}{\varepsilon}
 \allowdisplaybreaks
 
-\title[Union-closed families with few generators through a point]{A short proof of Knill's theorem on union-closed families,\\ and three generators through a point}
+\title[Union-closed families with three generators through a point]{Union-closed families with three generators\\ through a point, and a short proof of Knill's theorem}
 \author{Shrish Premkrishna}
 \date{December 22, 2026}
 \subjclass[2020]{05D05, 05C65}
@@ -68,12 +68,12 @@ If every point lies in at most two members of $\G$ and $A\in\G$ is properly cont
 There are no conditions on the sizes of the generators or on their intersections. In terms of lattices, Corollary~\ref{cor:anti} concerns families in which every member is a union of atoms, that is, of minimal nonempty members.
 
 \subsection*{Knill's theorem}
-In a dual form, which is the one we shall prove, Knill's theorem is a statement about graphs. In every graph with at least one edge there is an edge that is contained in at most half of the vertex sets inducing no isolated vertex. El-Zahar~\cite{EZ} posed this independently as a conjecture and proved special cases, and Llano, Montellano-Ballesteros, Rivera-Campo and Strausz~\cite{LMRS} gave a second proof. Knill's paper has 31 pages, and the article~\cite{LMRS} has nine. In Sections~\ref{sec:dual} and~\ref{sec:knill} we prove the theorem directly, in about one page and by nothing but counting. We found this proof while working on Theorem~\ref{thm:main}. We do not know whether it was known before, since we have not seen the full text of~\cite{EZ} and~\cite{LMRS}. The proof of Theorem~\ref{thm:main} refines the same count.
+In a dual form, which is the one we shall prove, Knill's theorem is a statement about graphs. In every graph with at least one edge there is an edge that is contained in at most half of the vertex sets inducing no isolated vertex. El-Zahar~\cite{EZ} posed this as a conjecture, apparently unaware of Knill's work, and proved special cases, and Llano, Montellano-Ballesteros, Rivera-Campo and Strausz~\cite{LMRS} gave a second proof. Knill's paper has 31 pages, and the article~\cite{LMRS} has nine. In Sections~\ref{sec:dual} and~\ref{sec:knill} we prove the theorem directly, in about one page and by nothing but counting. We found this proof while working on Theorem~\ref{thm:main}. We do not know whether it was known before, since we have not seen the full text of~\cite{EZ} and~\cite{LMRS}. The proof of Theorem~\ref{thm:main} refines the same count.
 
 \subsection*{Three generators through a point}
-Two cases with three generators through a point were known. Bruhn, Charbit, Schaudt and Telle~\cite{BCST} proved the conjecture if every point lies in at most three generators and every generator has at most three points. In their theorem generators may contain each other without restriction, so Theorem~\ref{thm:main} does not contain it. On 10 December 2026 Long~\cite[Section~8]{Long2} posted a proof for the case that every point lies in at most three generators and any two generators have at most one point in common. A generator that is properly contained in another one then has only one point, so Theorem~\ref{thm:main} does contain this case. For generators that pairwise meet in at most one point, Davis~\cite{Davis}, Tucker~\cite{Tucker} and, in other parts of the repository~\cite{Long2}, Long also report lower bounds for the frequency of every point, and Long's preprint~\cite{Long} characterizes the families of this kind that force a point as in the conjecture in every union-closed family containing them.
+Two cases with three generators through a point were known. Bruhn, Charbit, Schaudt and Telle~\cite{BCST} proved the conjecture if every point lies in at most three generators and every generator has at most three points. In their theorem generators may contain each other without restriction, so Theorem~\ref{thm:main} does not contain it. On 10 December 2026 Long~\cite[Section~8]{Long2} posted a proof for the case that every point lies in at most three generators and any two generators have at most one point in common. A generator that is properly contained in another one then has only one point, so Theorem~\ref{thm:main} does contain this case. For generators that pairwise meet in at most one point, Davis~\cite{Davis}, Tucker~\cite{Tucker} and, in other parts of the repository~\cite{Long2}, Long also report lower bounds for the frequency of every point under further regularity conditions, and Long's preprint~\cite{Long} characterizes the families of this kind that force a point as in the conjecture in every union-closed family containing them.
 
-Apart from the theorem of~\cite{BCST}, what remains open for three generators through a point is the case that some generator $A$ is properly contained in another one and has two points that do not lie in the same generators.
+Theorem~\ref{thm:main} does not cover the case that some generator $A$ is properly contained in another one and has two points that do not lie in the same generators. Part of this case is known, by~\cite{BCST} and by a theorem of Sarvate and Renaud~\cite{SR}: if two points form a member of a union-closed family, then one of them lies in at least half of the members. If we identify points that lie in the same generators, this applies when the points of $A$ lie in only two different sets of generators. In general the case is open.
 
 \section{The counting principle}\label{sec:dual}
 
@@ -211,6 +211,7 @@ AI systems (Anthropic Claude and OpenAI Codex) found the proofs, wrote the Lean 
 \bibitem{Long2} C. D. Long, \href{https://github.com/long-mathematics/frankl-union-closed-sets/blob/a7afc4485c/generators/two-laws/counting/counting.md}{Local counting for distinct unions}, GitHub repository long-mathematics/frankl-union-closed-sets, file \texttt{generators/two-laws/counting/counting.md}, 10 December 2026.
 \bibitem{mathlib} The mathlib Community, The Lean mathematical library, in \emph{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)}, ACM, 2020, 367--381.
 \bibitem{Lean} L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in \emph{Automated Deduction -- CADE 28}, Lecture Notes in Comput. Sci. 12699, Springer, 2021, 625--635.
+\bibitem{SR} D. G. Sarvate and J.-C. Renaud, On the union-closed sets conjecture, \emph{Ars Combin.} 27 (1989), 149--154.
 \bibitem{Tucker} S. Tucker, \href{https://github.com/Samuel-Tucker/frankl-biregular-high-girth}{High-girth $(d,3)$-biregular Frankl theorem and elementary linear-hypergraph fibre-counting tail}, GitHub repository, 2026.
 \end{thebibliography}
 \end{document}
