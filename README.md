@@ -2,7 +2,7 @@
 
 Shrish Premkrishna · December 22, 2026
 
-[Paper (PDF, 5 pages)](paper/union-closed.pdf) · [LaTeX source](paper/union-closed.tex) · [Lean proof](lean/README.md)
+[Paper (PDF, 6 pages)](paper/union-closed.pdf) · [LaTeX source](paper/union-closed.tex) · [Lean proof](lean/README.md)
 
 **Correction, December 22, 2026.** The main theorem is not new. On December 12, 2026 Mira [posted a proof](https://github.com/Mira-Cult/math/blob/ea28013bc7/notes/combinatorics/union-closed-families/manuscripts/three-generators.md) of a stronger theorem: Frankl's conjecture holds whenever every point lies in at most three generators, with no condition on containment, and even for every increasing probability distribution on the family. We found it only after the first version of this repository was public, and that version wrongly called the general case open. What this repository adds is a different, short proof of a special case, a direct proof of Knill's theorem, and a complete Lean proof of both.
 
