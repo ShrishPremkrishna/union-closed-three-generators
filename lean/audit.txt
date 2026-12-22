@@ -1,0 +1,51 @@
+@degree_three : ∀ {α : Type u_1} [inst : DecidableEq α] (F 𝒢 : Finset (Finset α)),
+  (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) →
+    (∃ A ∈ F, A ≠ ∅) →
+      𝒢 ⊆ F →
+        (∀ A ∈ F, ∃ S ⊆ 𝒢, A = S.biUnion id) →
+          (∀ (i : α), {A ∈ 𝒢 | i ∈ A}.card ≤ 3) →
+            (∀ A ∈ 𝒢, ∀ B ∈ 𝒢, A ⊂ B → ∀ i ∈ A, ∀ j ∈ A, ∀ C ∈ 𝒢, i ∈ C → j ∈ C) →
+              ∃ i, F.card ≤ 2 * {A ∈ F | i ∈ A}.card
+@degree_two : ∀ {α : Type u_1} [inst : DecidableEq α] (F 𝒢 : Finset (Finset α)),
+  (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) →
+    (∃ A ∈ F, A ≠ ∅) →
+      𝒢 ⊆ F →
+        (∀ A ∈ F, ∃ S ⊆ 𝒢, A = S.biUnion id) →
+          (∀ (i : α), {A ∈ 𝒢 | i ∈ A}.card ≤ 2) → ∃ i, F.card ≤ 2 * {A ∈ F | i ∈ A}.card
+@no_nesting : ∀ {α : Type u_1} [inst : DecidableEq α] (F 𝒢 : Finset (Finset α)),
+  (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) →
+    (∃ A ∈ F, A ≠ ∅) →
+      𝒢 ⊆ F →
+        (∀ A ∈ F, ∃ S ⊆ 𝒢, A = S.biUnion id) →
+          (∀ (i : α), {A ∈ 𝒢 | i ∈ A}.card ≤ 3) →
+            (∀ A ∈ 𝒢, ∀ B ∈ 𝒢, A ⊆ B → A = B) → ∃ i, F.card ≤ 2 * {A ∈ F | i ∈ A}.card
+def UnionClosed.DegreeThree : Prop :=
+∀ (α : Type) [inst : DecidableEq α] (F 𝒢 : Finset (Finset α)),
+  (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) →
+    (∃ A ∈ F, A ≠ ∅) →
+      𝒢 ⊆ F →
+        (∀ A ∈ F, ∃ S ⊆ 𝒢, A = S.biUnion id) →
+          (∀ (i : α), {A ∈ 𝒢 | i ∈ A}.card ≤ 3) →
+            (∀ A ∈ 𝒢, ∀ B ∈ 𝒢, A ⊂ B → ∀ i ∈ A, ∀ j ∈ A, ∀ C ∈ 𝒢, i ∈ C → j ∈ C) →
+              ∃ i, F.card ≤ 2 * {A ∈ F | i ∈ A}.card
+def UnionClosed.DegreeTwo : Prop :=
+∀ (α : Type) [inst : DecidableEq α] (F 𝒢 : Finset (Finset α)),
+  (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) →
+    (∃ A ∈ F, A ≠ ∅) →
+      𝒢 ⊆ F →
+        (∀ A ∈ F, ∃ S ⊆ 𝒢, A = S.biUnion id) →
+          (∀ (i : α), {A ∈ 𝒢 | i ∈ A}.card ≤ 2) → ∃ i, F.card ≤ 2 * {A ∈ F | i ∈ A}.card
+def UnionClosed.Antichain : Prop :=
+∀ (α : Type) [inst : DecidableEq α] (F 𝒢 : Finset (Finset α)),
+  (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) →
+    (∃ A ∈ F, A ≠ ∅) →
+      𝒢 ⊆ F →
+        (∀ A ∈ F, ∃ S ⊆ 𝒢, A = S.biUnion id) →
+          (∀ (i : α), {A ∈ 𝒢 | i ∈ A}.card ≤ 3) →
+            (∀ A ∈ 𝒢, ∀ B ∈ 𝒢, A ⊆ B → A = B) → ∃ i, F.card ≤ 2 * {A ∈ F | i ∈ A}.card
+UnionClosed.statement_one : DegreeThree
+UnionClosed.statement_two : DegreeTwo
+UnionClosed.statement_three : Antichain
+'UnionClosed.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnionClosed.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnionClosed.no_nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
